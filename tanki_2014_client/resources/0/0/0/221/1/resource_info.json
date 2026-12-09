@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.fp10.models.tankspanelmodel", "Bundle-Activator":"alternativa.init.PanelModelActivator"},
+	"is_lazy":false
+}

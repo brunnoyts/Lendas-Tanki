@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"platform.client.models.commons.osgi", "Bundle-Activator":"platform.client.models.commons.osgi.Activator"},
+	"is_lazy":false
+}

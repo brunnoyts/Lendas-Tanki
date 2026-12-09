@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.fp10.libraries.tanksservices", "Bundle-Activator":"alternativa.init.TanksServicesActivator"},
+	"is_lazy":false
+}

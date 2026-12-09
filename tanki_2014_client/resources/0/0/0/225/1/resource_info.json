@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.fp10.models.tankschatmodel", "Bundle-Activator":"alternativa.init.ChatModelActivator"},
+	"is_lazy":false
+}

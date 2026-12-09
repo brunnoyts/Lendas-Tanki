@@ -1,0 +1,14 @@
+<?xml version="1.0" ?><proplibs>
+	<library name="City Buildings" resource-id="4c" version="1"/>
+	<library name="Land Tiles" resource-id="51" version="1"/>
+	<library name="Industrial Elements" resource-id="4f" version="1"/>
+	<library name="Stuffs" resource-id="56" version="1"/>
+	<library name="NuBu 12" resource-id="52" version="1"/>
+	<library name="Bush" resource-id="4b" version="1"/>
+	<library name="Desert Houses" resource-id="4d" version="1"/>
+	<library name="Promotion" resource-id="55" version="1"/>
+	<library name="Outer Walls" resource-id="54" version="1"/>
+	<library name="Land Rocks" resource-id="50" version="1"/>
+	<library name="Waffle Fence" resource-id="57" version="1"/>
+	<library name="NuBu 9" resource-id="53" version="1"/>
+</proplibs>

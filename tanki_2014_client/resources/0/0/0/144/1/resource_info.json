@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.fp10.tanksforms", "Bundle-Activator":"init.TanksFormsActivator"},
+	"is_lazy":false
+}

@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.client.battleselect.osgi", "Bundle-Activator":"projects.tanks.client.battleselect.osgi.Activator"},
+	"is_lazy":false
+}

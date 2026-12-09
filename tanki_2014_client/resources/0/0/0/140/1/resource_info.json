@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"platform.client.core.general.socialnetwork.osgi", "Bundle-Activator":"platform.client.core.general.socialnetwork.osgi.Activator"},
+	"is_lazy":false
+}

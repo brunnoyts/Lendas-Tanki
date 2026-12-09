@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"platform.clients.fp10.libraries.alternativapartners", "Bundle-Activator":"platform.clients.fp10.libraries.alternativapartners.osgi.PartnersActivator"},
+	"is_lazy":false
+}

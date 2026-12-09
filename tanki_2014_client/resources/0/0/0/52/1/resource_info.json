@@ -1,0 +1,10 @@
+{
+	"params":{
+		"fps":30,
+		"frame_height":51,
+		"frame_width":256,
+		"num_frames":30
+	},
+	
+	"is_lazy":false
+}

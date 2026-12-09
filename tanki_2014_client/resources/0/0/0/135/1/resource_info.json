@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"alternativa.init.TanksFontsActivator", "Bundle-Activator":"alternativa.init.TanksFontsActivator"},
+	"is_lazy":false
+}

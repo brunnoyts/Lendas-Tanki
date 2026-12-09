@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.flash.commons", "Bundle-Activator":"projects.tanks.clients.flash.commons.osgi.Activator"},
+	"is_lazy":false
+}

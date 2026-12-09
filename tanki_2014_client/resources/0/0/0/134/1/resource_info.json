@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.fp10.models.tanksusermodel", "Bundle-Activator":"alternativa.init.UserModelActivator"},
+	"is_lazy":false
+}

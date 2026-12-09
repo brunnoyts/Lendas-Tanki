@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.client.tanksservices.osgi", "Bundle-Activator":"projects.tanks.client.tanksservices.osgi.Activator"},
+	"is_lazy":false
+}

@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"platform.clients.fp10.commons", "Bundle-Activator":"alternativa.init.CommonsActivator"},
+	"is_lazy":false
+}

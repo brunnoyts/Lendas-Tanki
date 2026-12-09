@@ -1,0 +1,7 @@
+<?xml version="1.0" ?><proplibs>
+	<library name="Land Tiles" resource-id="51" version="1"/>
+	<library name="Outer Walls" resource-id="54" version="1"/>
+	<library name="Industrial Bridge" resource-id="4e" version="1"/>
+	<library name="Waffle Fence" resource-id="57" version="1"/>
+	<library name="Promotion" resource-id="55" version="1"/>
+</proplibs>

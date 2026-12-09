@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.fp10.models.battlefieldmodel", "Bundle-Activator":"alternativa.init.BattlefieldModelActivator"},
+	"is_lazy":false
+}

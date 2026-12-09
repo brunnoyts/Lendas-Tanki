@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.flash.resources", "Bundle-Activator":"projects.tanks.clients.flash.resources.osgi.Activator"},
+	"is_lazy":false
+}

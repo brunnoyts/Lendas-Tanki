@@ -1,0 +1,4 @@
+{
+	"params":{"Bundle-Name":"projects.tanks.clients.fp10.models.tanksgaragemodel", "Bundle-Activator":"alternativa.init.GarageModelActivator"},
+	"is_lazy":false
+}
